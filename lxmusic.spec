@@ -9,10 +9,10 @@
 Summary:	Lightweight XMMS2 GUI frontend
 Name:     	lxmusic
 Version:	0.4.8
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphical desktop/Other
-URL:		https://www.lxde.org/
+URL:		http://www.lxde.org/
 #Source0:	https://downloads.sourceforge.net/lxde/%{name}-%{version}.tar.xz
 Source0:	https://github.com/lxde/lxmusic/archive/%{?snapshot:%{commit}}%{!?snapshot:%{version}}/%{name}-%{?snapshot:%{commit}}%{!?snapshot:%{version}}.tar.gz
 
